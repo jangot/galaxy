@@ -1,5 +1,7 @@
 # Galaxy
 
+(play)[https://galaxy.pulin.space/]
+
 An original 8-bit style fixed shooter for the browser, written in TypeScript.
 
 ## Getting started
